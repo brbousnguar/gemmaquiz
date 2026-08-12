@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz Wiki — Gemma4 × Wikipedia</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo">🧠</span>
+          <div>
+            <h1>Quiz&nbsp;Wiki</h1>
+            <p class="tagline">Wikipedia quizzes, generated locally by Gemma4</p>
+          </div>
+        </div>
+        <div id="status" class="status" data-state="loading">
+          <span class="dot"></span><span class="status-text">Checking model…</span>
+        </div>
+      </header>
+
+      <main id="view">
+        <!-- Screens are injected here by app.js -->
+      </main>
+
+      <footer class="footer">
+        <span>Runs on your machine · Ollama + Wikipedia · No data leaves your network except to en.wikipedia.org</span>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
